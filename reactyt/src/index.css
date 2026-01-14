@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body{
+  background-color: black;
+  color: white;
+}
+h1{
+  text-decoration: underline;
+  font-size: 50px;
+  font-weight: 600;
+
+  color: #fff;
+
+}
